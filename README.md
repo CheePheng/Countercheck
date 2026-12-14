@@ -4,6 +4,8 @@ An open-source accounts-payable assistant. It reads supplier invoices, checks ea
 purchase order, its deliveries and what was paid before, and holds anything doubtful for a person
 before money moves. Approved invoices post to the ledger exactly once.
 
+**Try it: https://countercheck.doctorwilddoctorwild.workers.dev**
+
 ![An invoice on hold: the changed bank account is outlined on the page, and the voucher explains why](docs/images/desk.png)
 
 ## What it does
